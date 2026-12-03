@@ -1,0 +1,12 @@
+schema_version: 1
+id: twig
+kind: app
+stack:
+  - typescript
+  - react
+  - electron
+interfaces: []
+dependencies:
+  - ms-provider
+  - ms-debt-manager
+  - ms-context-manager
